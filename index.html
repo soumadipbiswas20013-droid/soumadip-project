@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soumadip Biswas | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #080d18;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: #0d1422;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            color: #00d9ff;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00d9ff;
+        }
+
+        section {
+            padding: 90px 8%;
+        }
+
+        .home {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .home h1 {
+            font-size: clamp(35px, 6vw, 65px);
+            margin: 15px 0;
+        }
+
+        .home h1 span {
+            color: #00d9ff;
+        }
+
+        .home p {
+            color: #aab5c5;
+            max-width: 600px;
+            font-size: 18px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background: #00d9ff;
+            color: #080d18;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: 0.3s;
+            width: fit-content;
+        }
+
+        .btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 0 20px #00d9ff70;
+        }
+
+        h2 {
+            color: #00d9ff;
+            font-size: 32px;
+            margin-bottom: 25px;
+        }
+
+        .about p {
+            color: #b5c0d0;
+            max-width: 750px;
+        }
+
+        .skills, .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #111c2d;
+            padding: 25px;
+            border: 1px solid #24354c;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            border-color: #00d9ff;
+        }
+
+        .card h3 {
+            color: #00d9ff;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #aab5c5;
+        }
+
+        .contact p {
+            color: #aab5c5;
+            margin: 10px 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #0d1422;
+            color: #8b9aaf;
+        }
+
+        @media(max-width: 650px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+                font-size: 13px;
+            }
+
+            section {
+                padding: 65px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">SOUMADIP.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="home" id="home">
+    <p>HELLO, WELCOME TO MY WEBSITE</p>
+
+    <h1>I'm <span>Soumadip Biswas</span></h1>
+
+    <h3>Young Developer | Web Creator | Tech Enthusiast</h3>
+
+    <p>
+        I love technology, programming, artificial intelligence
+        and building creative digital projects.
+    </p>
+
+    <a href="#about" class="btn">Explore More</a>
+</section>
+
+<section class="about" id="about">
+    <h2>About Me</h2>
+
+    <p>
+        Hello! I'm Soumadip Biswas, a young developer passionate
+        about technology and innovation. I enjoy creating websites,
+        exploring AI and learning programming languages.
+        My goal is to build useful digital solutions and turn
+        creative ideas into reality.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+
+    <div class="skills">
+        <div class="card"><h3>HTML</h3><p>Web Structure</p></div>
+        <div class="card"><h3>CSS</h3><p>Web Design</p></div>
+        <div class="card"><h3>JavaScript</h3><p>Web Development</p></div>
+        <div class="card"><h3>C</h3><p>Programming</p></div>
+        <div class="card"><h3>Rust</h3><p>Learning Programming</p></div>
+        <div class="card"><h3>AI</h3><p>Artificial Intelligence</p></div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="projects">
+        <div class="card">
+            <h3>SOUL</h3>
+            <p>Soumadip Orbit Universal Labs — my technology project.</p>
+        </div>
+
+        <div class="card">
+            <h3>SOUL AI</h3>
+            <p>An AI assistant project with a modern chat interface.</p>
+        </div>
+
+        <div class="card">
+            <h3>SOUL CYBERGUARD</h3>
+            <p>A cybersecurity awareness and safety project.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+
+    <p>Interested in technology or collaboration?</p>
+    <p>Email: your-email@example.com</p>
+
+    <a href="mailto:your-email@example.com" class="btn">
+        Send Email
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Soumadip Biswas. All Rights Reserved.</p>
+    <p>Built with HTML, CSS & JavaScript</p>
+</footer>
+
+</body>
+</html>
